@@ -1,0 +1,3 @@
+# ICVEC fusion, calibration, training, and candidate-level inference use Python's
+# standard library only. Upstream detector/segmenter/VLM adapters have separate
+# dependencies and are intentionally not included in this prototype.
